@@ -1,4 +1,4 @@
-[![MasterHead]([https://jifu-pub-images.oss-ap-southeast-2.aliyuncs.com/202212101252563.png)](https://oss.megabit.co.nz/jifu/uploads/2027-01-02_182619_614.jpg)]()
+[![MasterHead](https://jifu-pub-images.oss-ap-southeast-2.aliyuncs.com/202212101252563.png)](https://oss.megabit.co.nz/jifu/uploads/2027-01-02_182619_614.jpg)
 
 <h1 align="center">Hi 👋, I'm JiFu</h1>
 <h3 align="center">A passionate full stack developer from NZ</h3>
